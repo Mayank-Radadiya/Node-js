@@ -1,0 +1,17 @@
+REST API //  => json data
+
+
+GET   /Users      -> All user data
+GET   /Users/1    -> User data Id 1
+
+
+PUT    /User/1    -> upload file 
+
+POST   /Users     -> create new data of user
+
+PATCH   /Users/1  -> Edit Users Data with Id 1
+
+DELETE  /Users/1   -> Delete User info with id 1
+
+
+here GET, PATCH, DELETE, PUT use same URl so we use app.route.It is easy to manage code

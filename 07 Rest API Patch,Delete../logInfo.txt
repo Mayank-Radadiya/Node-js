@@ -1,0 +1,6 @@
+ Time: 1720501111751  Path : /user/100  Method: GET 
+ Time: 1720501115255  Path : /user/100  Method: GET 
+ Time: 1720501130676  Path : /user/100  Method: POST 
+ Time: 1720501144582  Path : /user/1000  Method: GET 
+ Time: 1720506890696  Path : /user  Method: GET 
+ Time: 1720508554726  Path : /user  Method: GET 

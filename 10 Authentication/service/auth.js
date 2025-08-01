@@ -1,0 +1,29 @@
+// import jwt
+import jwt from "jsonwebtoken";
+import dotenv from "dotenv";
+
+dotenv.config(); 
+
+
+function setUser(user) {
+  return jwt.sign(
+    {
+      _id: user._id,
+      email: user.email,
+    },
+    process.env.SECRET
+  );
+}
+
+function getUser(token) {
+  if (!token) return null;
+  try {
+    return jwt.verify(token, process.env.SECRET); 
+  } catch (error) {
+    console.error("Invalid token:", error); 
+    return null;
+    
+  }
+}
+
+export { setUser, getUser };

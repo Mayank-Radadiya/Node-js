@@ -1,0 +1,15 @@
+add 
+"type" : "module"
+in package.json to use import method...
+
+
+connect db  using mongoose connection
+
+must use dotenv package for env file
+dotenv.config()
+
+
+username: NodeJs_Project 
+passWord : jon123
+
+mongodb+srv://NodeJs_Project:<password>@cluster01nodejs.2dtgey5.mongodb.net/
